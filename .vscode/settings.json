@@ -1,0 +1,13 @@
+{
+    "files.associations": {
+        "ui.h": "c",
+        "stdio.h": "c",
+        "layer.h": "c",
+        "player.h": "c",
+        "time.h": "c",
+        "unistd.h": "c",
+        "stdlib.h": "c",
+        "mosquitto.h": "c",
+        "cjson.h": "c"
+    }
+}
